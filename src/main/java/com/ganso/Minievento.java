@@ -526,6 +526,6 @@ public class Minievento {
             }
             default -> {
             }
-        }
+        } 
     }
 }
